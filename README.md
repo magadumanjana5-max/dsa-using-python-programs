@@ -24,3 +24,26 @@ Expected output is saved in [`output.txt`](./output.txt):
 Input: nums = [2, 7, 11, 15] , target = 9
 Output: [0, 1]
 ```
+
+## Palindrome Number
+
+The program in [`polindrome Number.py`](./polindrome%20Number.py) checks
+whether an integer reads the same forward and backward. Negative numbers are
+not palindromes. It reverses the digits of a non-negative number and compares
+the result with the original number.
+
+The digit-reversal loop takes O(d) time and O(1) additional space, where `d`
+is the number of digits.
+
+## Run
+
+```bash
+python "polindrome Number.py"
+```
+
+Example output:
+
+```text
+Input: 121
+Output: True
+```
