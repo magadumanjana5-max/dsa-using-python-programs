@@ -47,3 +47,31 @@ Example output:
 Input: 121
 Output: True
 ```
+
+## Add Two Numbers
+
+The program in [`Add Two Numbers.py`](./Add%20Two%20Numbers.py) adds two
+non-negative integers represented by linked lists. Each node stores one digit,
+with the least significant digit first. For example, `[2, 4, 3]` represents
+342.
+
+The solution walks through both lists one digit at a time, adds the digits and
+any carry, and appends the resulting digit to a new linked list. If one list
+ends first, its remaining digits are treated as zero. The loop continues while
+either list has digits or a final carry remains.
+
+The algorithm takes O(max(m, n)) time and uses O(max(m, n)) additional space
+for the result, where `m` and `n` are the lengths of the input lists.
+
+## Run
+
+```bash
+python "Add Two Numbers.py"
+```
+
+Example output:
+
+```text
+Input: l1 = [2, 4, 3], l2 = [5, 6, 4]
+Output: [7, 0, 8]
+```
