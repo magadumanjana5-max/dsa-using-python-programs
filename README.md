@@ -75,3 +75,26 @@ Example output:
 Input: l1 = [2, 4, 3], l2 = [5, 6, 4]
 Output: [7, 0, 8]
 ```
+
+## Valid Parentheses
+
+The program in [`Valid Parentheses.py`](./Valid%20Parentheses.py) checks
+whether opening and closing parentheses, braces, and brackets are correctly
+matched and nested. It uses a stack to track opening brackets and rejects a
+closing bracket when it does not match the most recent opening bracket.
+
+The algorithm takes O(n) time and O(n) additional space, where `n` is the
+length of the input string.
+
+## Run
+
+```bash
+python "Valid Parentheses.py"
+```
+
+Example output:
+
+```text
+Input: ()[]{}
+Output: True
+```
