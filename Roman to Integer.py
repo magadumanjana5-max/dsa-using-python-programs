@@ -21,7 +21,7 @@ class Solution:
         return total
 
 
-if __name__ == "__main__":
+if __name__ == "__main__":=
     s = "MCMXCIV"
     solution = Solution()
     result = solution.romanToInt(s)
